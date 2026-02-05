@@ -1,0 +1,8 @@
+{
+   "tasks": {
+      "start": {
+         "description": "Run the script",
+         "command": "deno run --allow-env='ZED_*' debug-arg-quoting.ts"
+      }
+   }
+}
